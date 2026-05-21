@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gerenciamento de petshop", "Gerenciamento de petshop.csproj", "{EDC7A07E-D147-408E-AA3B-FFCDBF3DE841}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EDC7A07E-D147-408E-AA3B-FFCDBF3DE841}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EDC7A07E-D147-408E-AA3B-FFCDBF3DE841}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EDC7A07E-D147-408E-AA3B-FFCDBF3DE841}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EDC7A07E-D147-408E-AA3B-FFCDBF3DE841}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A53D6936-1838-4A32-B06C-1008316BF94E}
+	EndGlobalSection
+EndGlobal

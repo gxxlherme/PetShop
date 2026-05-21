@@ -1,0 +1,22 @@
+C:\Users\escam\source\repos\Gerenciamento de petshop\bin\Debug\Gerenciamento de petshop.exe.config
+C:\Users\escam\source\repos\Gerenciamento de petshop\bin\Debug\Gerenciamento de petshop.exe
+C:\Users\escam\source\repos\Gerenciamento de petshop\bin\Debug\Gerenciamento de petshop.pdb
+C:\Users\escam\source\repos\Gerenciamento de petshop\obj\Debug\Gerenciamento de petshop.csproj.AssemblyReference.cache
+C:\Users\escam\source\repos\Gerenciamento de petshop\obj\Debug\Gerenciamento_de_petshop.Form1.resources
+C:\Users\escam\source\repos\Gerenciamento de petshop\obj\Debug\Gerenciamento_de_petshop.FormCliente.resources
+C:\Users\escam\source\repos\Gerenciamento de petshop\obj\Debug\Gerenciamento_de_petshop.FormPet.resources
+C:\Users\escam\source\repos\Gerenciamento de petshop\obj\Debug\Gerenciamento_de_petshop.Properties.Resources.resources
+C:\Users\escam\source\repos\Gerenciamento de petshop\obj\Debug\Gerenciamento de petshop.csproj.GenerateResource.cache
+C:\Users\escam\source\repos\Gerenciamento de petshop\obj\Debug\Gerenciamento de petshop.csproj.CoreCompileInputs.cache
+C:\Users\escam\source\repos\Gerenciamento de petshop\obj\Debug\Gerenciamento de petshop.exe
+C:\Users\escam\source\repos\Gerenciamento de petshop\obj\Debug\Gerenciamento de petshop.pdb
+C:\Users\escam\source\repos\Gerenciamento de petshop\obj\Debug\Gerenciamento de petshop.exe.config
+C:\Users\escam\source\repos\Gerenciamento de petshop\bin\Debug\Dapper.dll
+C:\Users\escam\source\repos\Gerenciamento de petshop\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\escam\source\repos\Gerenciamento de petshop\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\escam\source\repos\Gerenciamento de petshop\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\escam\source\repos\Gerenciamento de petshop\bin\Debug\Dapper.xml
+C:\Users\escam\source\repos\Gerenciamento de petshop\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\escam\source\repos\Gerenciamento de petshop\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\escam\source\repos\Gerenciamento de petshop\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\escam\source\repos\Gerenciamento de petshop\obj\Debug\Gerencia.3539D999.Up2Date
